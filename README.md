@@ -21,6 +21,8 @@ npm install express
 ## 2. Install kubectl and minikube
 Kubectl is the command-line tool used to interact with K8S clusters. To install it go to official kubernetes documentation at the link below:
 
-https://kubernetes.io/docs/home/ 
+https://kubernetes.io/docs/tasks/tools/
 
 From there, open Task -> Install Tools, choose your operating systems, and follow the installation commands provided. After 
+
+![Alt text](./public/k8sweb.png)
