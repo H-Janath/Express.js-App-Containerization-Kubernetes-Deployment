@@ -1,0 +1,12 @@
+{
+  "name": "k8ss",
+  "version": "1.0.0",
+  "description": "In this README file i will guide you step by step how to containerized Express js application and deploy it in k8s in local machine with help of kubectl and minikube",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
